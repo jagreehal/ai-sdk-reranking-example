@@ -1,0 +1,23 @@
+{
+  "name": "ai-sdk-reranking-example",
+  "version": "1.0.0",
+  "description": "Example of reranking with the AI SDK and Ollama",
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "compare": "tsx src/comparison.ts",
+    "dev": "tsx watch src/index.ts"
+  },
+  "dependencies": {
+    "ai": "^6.0.1",
+    "ai-sdk-ollama": "^3.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.0.3",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}
